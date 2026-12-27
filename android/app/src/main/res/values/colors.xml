@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seedchat_bg">#0b0e11</color>
+    <color name="seedchat_surface">#12171d</color>
+    <color name="seedchat_accent">#10b981</color>
+</resources>

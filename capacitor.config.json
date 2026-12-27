@@ -1,0 +1,11 @@
+{
+  "appId": "app.seedchat.mobile",
+  "appName": "SeedChat",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0b0e11"
+  }
+}

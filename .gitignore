@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# APKs & signing keys (never commit secrets/keystores)
+SeedChat.apk
+*.apk
+*.idsig
+*.jks
+*.keystore
+
+# Android local / build files
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
